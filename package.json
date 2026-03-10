@@ -10,8 +10,9 @@
     "deploy": "npm run build && wrangler deploy"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.9.1",
+    "@cloudflare/vite-plugin": "^1.26.1",
     "vite": "^7.0.3",
+    "vite-plugin-solid": "^2.11.10",
     "wrangler": "^4.24.0"
   },
   "dependencies": {
